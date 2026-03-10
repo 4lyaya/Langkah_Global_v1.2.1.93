@@ -1,0 +1,1066 @@
+{
+  "project": "Laravel App Directory Structure",
+  "generated_at": "2026-03-10T00:58:46.582Z",
+  "structure": {
+    "App": {
+      "name": "App",
+      "type": "directory",
+      "path": "app/",
+      "children": [
+        {
+          "name": "Application",
+          "path": "app/Application",
+          "children": [
+            {
+              "name": "Admin",
+              "path": "app/Application/Admin",
+              "children": [
+                {
+                  "name": "Commands",
+                  "path": "app/Application/Admin/Commands",
+                  "children": []
+                },
+                {
+                  "name": "Queries",
+                  "path": "app/Application/Admin/Queries",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Impersonate",
+              "path": "app/Application/Impersonate",
+              "children": [
+                {
+                  "name": "Commands",
+                  "path": "app/Application/Impersonate/Commands",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Post",
+              "path": "app/Application/Post",
+              "children": [
+                {
+                  "name": "Commands",
+                  "path": "app/Application/Post/Commands",
+                  "children": []
+                },
+                {
+                  "name": "Queries",
+                  "path": "app/Application/Post/Queries",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "User",
+              "path": "app/Application/User",
+              "children": [
+                {
+                  "name": "Commands",
+                  "path": "app/Application/User/Commands",
+                  "children": []
+                },
+                {
+                  "name": "Queries",
+                  "path": "app/Application/User/Queries",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Console",
+          "path": "app/Console",
+          "children": [
+            {
+              "name": "Commands",
+              "path": "app/Console/Commands",
+              "children": [
+                {
+                  "name": "ProjectServeCommand.php",
+                  "path": "app/Console/Commands/ProjectServeCommand.php"
+                },
+                {
+                  "name": "ProjectSetupCommand.php",
+                  "path": "app/Console/Commands/ProjectSetupCommand.php"
+                }
+              ]
+            },
+            {
+              "name": "Kernel.php",
+              "path": "app/Console/Kernel.php"
+            }
+          ]
+        },
+        {
+          "name": "Core",
+          "path": "app/Core",
+          "children": [
+            {
+              "name": "Contracts",
+              "path": "app/Core/Contracts",
+              "children": [
+                {
+                  "name": "AdminServiceInterface.php",
+                  "path": "app/Core/Contracts/AdminServiceInterface.php"
+                },
+                {
+                  "name": "ImpersonationServiceInterface.php",
+                  "path": "app/Core/Contracts/ImpersonationServiceInterface.php"
+                },
+                {
+                  "name": "PermissionServiceInterface.php",
+                  "path": "app/Core/Contracts/PermissionServiceInterface.php"
+                }
+              ]
+            },
+            {
+              "name": "Exceptions",
+              "path": "app/Core/Exceptions",
+              "children": [
+                {
+                  "name": "AdminException.php",
+                  "path": "app/Core/Exceptions/AdminException.php"
+                },
+                {
+                  "name": "ImpersonationException.php",
+                  "path": "app/Core/Exceptions/ImpersonationException.php"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Domain",
+          "path": "app/Domain",
+          "children": [
+            {
+              "name": "Admin",
+              "path": "app/Domain/Admin",
+              "children": [
+                {
+                  "name": "DTOs",
+                  "path": "app/Domain/Admin/DTOs",
+                  "children": [
+                    {
+                      "name": "CreateAdminDTO.php",
+                      "path": "app/Domain/Admin/DTOs/CreateAdminDTO.php"
+                    },
+                    {
+                      "name": "UpdateAdminDTO.php",
+                      "path": "app/Domain/Admin/DTOs/UpdateAdminDTO.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Events",
+                  "path": "app/Domain/Admin/Events",
+                  "children": []
+                },
+                {
+                  "name": "Exceptions",
+                  "path": "app/Domain/Admin/Exceptions",
+                  "children": [
+                    {
+                      "name": "AdminException.php",
+                      "path": "app/Domain/Admin/Exceptions/AdminException.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Listeners",
+                  "path": "app/Domain/Admin/Listeners",
+                  "children": []
+                },
+                {
+                  "name": "Models",
+                  "path": "app/Domain/Admin/Models",
+                  "children": [
+                    {
+                      "name": "Admin.php",
+                      "path": "app/Domain/Admin/Models/Admin.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Policies",
+                  "path": "app/Domain/Admin/Policies",
+                  "children": []
+                },
+                {
+                  "name": "Repositories",
+                  "path": "app/Domain/Admin/Repositories",
+                  "children": [
+                    {
+                      "name": "AdminRepositoryInterface.php",
+                      "path": "app/Domain/Admin/Repositories/AdminRepositoryInterface.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Services",
+                  "path": "app/Domain/Admin/Services",
+                  "children": [
+                    {
+                      "name": "AdminService.php",
+                      "path": "app/Domain/Admin/Services/AdminService.php"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Comment",
+              "path": "app/Domain/Comment",
+              "children": [
+                {
+                  "name": "DTOs",
+                  "path": "app/Domain/Comment/DTOs",
+                  "children": []
+                },
+                {
+                  "name": "Events",
+                  "path": "app/Domain/Comment/Events",
+                  "children": []
+                },
+                {
+                  "name": "Exceptions",
+                  "path": "app/Domain/Comment/Exceptions",
+                  "children": []
+                },
+                {
+                  "name": "Listeners",
+                  "path": "app/Domain/Comment/Listeners",
+                  "children": []
+                },
+                {
+                  "name": "Models",
+                  "path": "app/Domain/Comment/Models",
+                  "children": [
+                    {
+                      "name": "Comment.php",
+                      "path": "app/Domain/Comment/Models/Comment.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Policies",
+                  "path": "app/Domain/Comment/Policies",
+                  "children": [
+                    {
+                      "name": "CommentPolicy.php",
+                      "path": "app/Domain/Comment/Policies/CommentPolicy.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Repositories",
+                  "path": "app/Domain/Comment/Repositories",
+                  "children": []
+                },
+                {
+                  "name": "Services",
+                  "path": "app/Domain/Comment/Services",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Impersonate",
+              "path": "app/Domain/Impersonate",
+              "children": [
+                {
+                  "name": "DTOs",
+                  "path": "app/Domain/Impersonate/DTOs",
+                  "children": [
+                    {
+                      "name": "ImpersonateSessionDTO.php",
+                      "path": "app/Domain/Impersonate/DTOs/ImpersonateSessionDTO.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Events",
+                  "path": "app/Domain/Impersonate/Events",
+                  "children": []
+                },
+                {
+                  "name": "Exceptions",
+                  "path": "app/Domain/Impersonate/Exceptions",
+                  "children": [
+                    {
+                      "name": "ImpersonateException.php",
+                      "path": "app/Domain/Impersonate/Exceptions/ImpersonateException.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Listeners",
+                  "path": "app/Domain/Impersonate/Listeners",
+                  "children": []
+                },
+                {
+                  "name": "Models",
+                  "path": "app/Domain/Impersonate/Models",
+                  "children": []
+                },
+                {
+                  "name": "Policies",
+                  "path": "app/Domain/Impersonate/Policies",
+                  "children": []
+                },
+                {
+                  "name": "Repositories",
+                  "path": "app/Domain/Impersonate/Repositories",
+                  "children": []
+                },
+                {
+                  "name": "Services",
+                  "path": "app/Domain/Impersonate/Services",
+                  "children": [
+                    {
+                      "name": "ImpersonateService.php",
+                      "path": "app/Domain/Impersonate/Services/ImpersonateService.php"
+                    },
+                    {
+                      "name": "ImpersonateServiceInterface.php",
+                      "path": "app/Domain/Impersonate/Services/ImpersonateServiceInterface.php"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Like",
+              "path": "app/Domain/Like",
+              "children": [
+                {
+                  "name": "Models",
+                  "path": "app/Domain/Like/Models",
+                  "children": [
+                    {
+                      "name": "Like.php",
+                      "path": "app/Domain/Like/Models/Like.php"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Notification",
+              "path": "app/Domain/Notification",
+              "children": [
+                {
+                  "name": "DTOs",
+                  "path": "app/Domain/Notification/DTOs",
+                  "children": []
+                },
+                {
+                  "name": "Events",
+                  "path": "app/Domain/Notification/Events",
+                  "children": []
+                },
+                {
+                  "name": "Exceptions",
+                  "path": "app/Domain/Notification/Exceptions",
+                  "children": []
+                },
+                {
+                  "name": "Listeners",
+                  "path": "app/Domain/Notification/Listeners",
+                  "children": []
+                },
+                {
+                  "name": "Models",
+                  "path": "app/Domain/Notification/Models",
+                  "children": [
+                    {
+                      "name": "Notification.php",
+                      "path": "app/Domain/Notification/Models/Notification.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Policies",
+                  "path": "app/Domain/Notification/Policies",
+                  "children": [
+                    {
+                      "name": "NotificationPolicy.php",
+                      "path": "app/Domain/Notification/Policies/NotificationPolicy.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Repositories",
+                  "path": "app/Domain/Notification/Repositories",
+                  "children": []
+                },
+                {
+                  "name": "Services",
+                  "path": "app/Domain/Notification/Services",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Post",
+              "path": "app/Domain/Post",
+              "children": [
+                {
+                  "name": "DTOs",
+                  "path": "app/Domain/Post/DTOs",
+                  "children": [
+                    {
+                      "name": "CreatePostDTO.php",
+                      "path": "app/Domain/Post/DTOs/CreatePostDTO.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Events",
+                  "path": "app/Domain/Post/Events",
+                  "children": []
+                },
+                {
+                  "name": "Exceptions",
+                  "path": "app/Domain/Post/Exceptions",
+                  "children": []
+                },
+                {
+                  "name": "Listeners",
+                  "path": "app/Domain/Post/Listeners",
+                  "children": []
+                },
+                {
+                  "name": "Models",
+                  "path": "app/Domain/Post/Models",
+                  "children": [
+                    {
+                      "name": "Post.php",
+                      "path": "app/Domain/Post/Models/Post.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Policies",
+                  "path": "app/Domain/Post/Policies",
+                  "children": [
+                    {
+                      "name": "PostPolicy.php",
+                      "path": "app/Domain/Post/Policies/PostPolicy.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Repositories",
+                  "path": "app/Domain/Post/Repositories",
+                  "children": [
+                    {
+                      "name": "PostRepositoryInterface.php",
+                      "path": "app/Domain/Post/Repositories/PostRepositoryInterface.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Services",
+                  "path": "app/Domain/Post/Services",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "User",
+              "path": "app/Domain/User",
+              "children": [
+                {
+                  "name": "DTOs",
+                  "path": "app/Domain/User/DTOs",
+                  "children": [
+                    {
+                      "name": "UpdateUserDTO.php",
+                      "path": "app/Domain/User/DTOs/UpdateUserDTO.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Events",
+                  "path": "app/Domain/User/Events",
+                  "children": []
+                },
+                {
+                  "name": "Exceptions",
+                  "path": "app/Domain/User/Exceptions",
+                  "children": [
+                    {
+                      "name": "UserException.php",
+                      "path": "app/Domain/User/Exceptions/UserException.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Listeners",
+                  "path": "app/Domain/User/Listeners",
+                  "children": []
+                },
+                {
+                  "name": "Models",
+                  "path": "app/Domain/User/Models",
+                  "children": [
+                    {
+                      "name": "User.php",
+                      "path": "app/Domain/User/Models/User.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Policies",
+                  "path": "app/Domain/User/Policies",
+                  "children": []
+                },
+                {
+                  "name": "Repositories",
+                  "path": "app/Domain/User/Repositories",
+                  "children": [
+                    {
+                      "name": "UserRepositoryInterface.php",
+                      "path": "app/Domain/User/Repositories/UserRepositoryInterface.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Services",
+                  "path": "app/Domain/User/Services",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Domains",
+          "path": "app/Domains",
+          "children": [
+            {
+              "name": "Admin",
+              "path": "app/Domains/Admin",
+              "children": [
+                {
+                  "name": "DataTransferObjects",
+                  "path": "app/Domains/Admin/DataTransferObjects",
+                  "children": [
+                    {
+                      "name": "AdminData.php",
+                      "path": "app/Domains/Admin/DataTransferObjects/AdminData.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Exceptions",
+                  "path": "app/Domains/Admin/Exceptions",
+                  "children": [
+                    {
+                      "name": "AdminException.php",
+                      "path": "app/Domains/Admin/Exceptions/AdminException.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Models",
+                  "path": "app/Domains/Admin/Models",
+                  "children": [
+                    {
+                      "name": "Admin.php",
+                      "path": "app/Domains/Admin/Models/Admin.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Repositories",
+                  "path": "app/Domains/Admin/Repositories",
+                  "children": [
+                    {
+                      "name": "AdminRepository.php",
+                      "path": "app/Domains/Admin/Repositories/AdminRepository.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Services",
+                  "path": "app/Domains/Admin/Services",
+                  "children": [
+                    {
+                      "name": "AdminService.php",
+                      "path": "app/Domains/Admin/Services/AdminService.php"
+                    },
+                    {
+                      "name": "ImpersonationService.php",
+                      "path": "app/Domains/Admin/Services/ImpersonationService.php"
+                    },
+                    {
+                      "name": "PermissionService.php",
+                      "path": "app/Domains/Admin/Services/PermissionService.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "{DataTransferObjects,Models,Repositories,Services,Events,Exceptions,Listeners,Notifications,Policies,Http",
+                  "path": "app/Domains/Admin/{DataTransferObjects,Models,Repositories,Services,Events,Exceptions,Listeners,Notifications,Policies,Http",
+                  "children": [
+                    {
+                      "name": "{Controllers,Middleware,Requests}}",
+                      "path": "app/Domains/Admin/{DataTransferObjects,Models,Repositories,Services,Events,Exceptions,Listeners,Notifications,Policies,Http/{Controllers,Middleware,Requests}}",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Auth",
+              "path": "app/Domains/Auth",
+              "children": [
+                {
+                  "name": "Http",
+                  "path": "app/Domains/Auth/Http",
+                  "children": [
+                    {
+                      "name": "Controllers",
+                      "path": "app/Domains/Auth/Http/Controllers",
+                      "children": [
+                        {
+                          "name": "ImpersonationController.php",
+                          "path": "app/Domains/Auth/Http/Controllers/ImpersonationController.php"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "{Http",
+                  "path": "app/Domains/Auth/{Http",
+                  "children": [
+                    {
+                      "name": "{Controllers,Middleware,Requests},Repositories,Services}",
+                      "path": "app/Domains/Auth/{Http/{Controllers,Middleware,Requests},Repositories,Services}",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Post",
+              "path": "app/Domains/Post",
+              "children": [
+                {
+                  "name": "Policies",
+                  "path": "app/Domains/Post/Policies",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "User",
+              "path": "app/Domains/User",
+              "children": [
+                {
+                  "name": "Models",
+                  "path": "app/Domains/User/Models",
+                  "children": [
+                    {
+                      "name": "User.php",
+                      "path": "app/Domains/User/Models/User.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "{DataTransferObjects,Http",
+                  "path": "app/Domains/User/{DataTransferObjects,Http",
+                  "children": [
+                    {
+                      "name": "Controllers,Policies}",
+                      "path": "app/Domains/User/{DataTransferObjects,Http/Controllers,Policies}",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "{Notification,Post,User}",
+              "path": "app/Domains/{Notification,Post,User}",
+              "children": [
+                {
+                  "name": "{Http",
+                  "path": "app/Domains/{Notification,Post,User}/{Http",
+                  "children": [
+                    {
+                      "name": "{Controllers,Requests},Models,Repositories,Services}",
+                      "path": "app/Domains/{Notification,Post,User}/{Http/{Controllers,Requests},Models,Repositories,Services}",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Exceptions",
+          "path": "app/Exceptions",
+          "children": [
+            {
+              "name": "Handler.php",
+              "path": "app/Exceptions/Handler.php"
+            }
+          ]
+        },
+        {
+          "name": "Helpers",
+          "path": "app/Helpers",
+          "children": [
+            {
+              "name": "LanguageHelper.php",
+              "path": "app/Helpers/LanguageHelper.php"
+            }
+          ]
+        },
+        {
+          "name": "Http",
+          "path": "app/Http",
+          "children": [
+            {
+              "name": "Controllers",
+              "path": "app/Http/Controllers",
+              "children": [
+                {
+                  "name": "Admin",
+                  "path": "app/Http/Controllers/Admin",
+                  "children": [
+                    {
+                      "name": "AdminDashboardController.php",
+                      "path": "app/Http/Controllers/Admin/AdminDashboardController.php"
+                    },
+                    {
+                      "name": "AdminManageController.php",
+                      "path": "app/Http/Controllers/Admin/AdminManageController.php"
+                    },
+                    {
+                      "name": "AnalyticsController.php",
+                      "path": "app/Http/Controllers/Admin/AnalyticsController.php"
+                    },
+                    {
+                      "name": "ImpersonateController.php",
+                      "path": "app/Http/Controllers/Admin/ImpersonateController.php"
+                    },
+                    {
+                      "name": "PostController.php",
+                      "path": "app/Http/Controllers/Admin/PostController.php"
+                    },
+                    {
+                      "name": "UserController.php",
+                      "path": "app/Http/Controllers/Admin/UserController.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Api",
+                  "path": "app/Http/Controllers/Api",
+                  "children": []
+                },
+                {
+                  "name": "Auth",
+                  "path": "app/Http/Controllers/Auth",
+                  "children": [
+                    {
+                      "name": "LoginController.php",
+                      "path": "app/Http/Controllers/Auth/LoginController.php"
+                    },
+                    {
+                      "name": "RegisterController.php",
+                      "path": "app/Http/Controllers/Auth/RegisterController.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "CommentController.php",
+                  "path": "app/Http/Controllers/CommentController.php"
+                },
+                {
+                  "name": "Controller.php",
+                  "path": "app/Http/Controllers/Controller.php"
+                },
+                {
+                  "name": "LanguageController.php",
+                  "path": "app/Http/Controllers/LanguageController.php"
+                },
+                {
+                  "name": "NotificationController.php",
+                  "path": "app/Http/Controllers/NotificationController.php"
+                },
+                {
+                  "name": "PostController.php",
+                  "path": "app/Http/Controllers/PostController.php"
+                },
+                {
+                  "name": "ProfileController.php",
+                  "path": "app/Http/Controllers/ProfileController.php"
+                },
+                {
+                  "name": "UserSearchController.php",
+                  "path": "app/Http/Controllers/UserSearchController.php"
+                }
+              ]
+            },
+            {
+              "name": "Kernel.php",
+              "path": "app/Http/Kernel.php"
+            },
+            {
+              "name": "Middleware",
+              "path": "app/Http/Middleware",
+              "children": [
+                {
+                  "name": "AdminMiddleware.php",
+                  "path": "app/Http/Middleware/AdminMiddleware.php"
+                },
+                {
+                  "name": "AllPermissionsMiddleware.php",
+                  "path": "app/Http/Middleware/AllPermissionsMiddleware.php"
+                },
+                {
+                  "name": "AnyPermissionMiddleware.php",
+                  "path": "app/Http/Middleware/AnyPermissionMiddleware.php"
+                },
+                {
+                  "name": "Authenticate.php",
+                  "path": "app/Http/Middleware/Authenticate.php"
+                },
+                {
+                  "name": "EncryptCookies.php",
+                  "path": "app/Http/Middleware/EncryptCookies.php"
+                },
+                {
+                  "name": "ImpersonateMiddleware.php",
+                  "path": "app/Http/Middleware/ImpersonateMiddleware.php"
+                },
+                {
+                  "name": "LocalizationMiddleware.php",
+                  "path": "app/Http/Middleware/LocalizationMiddleware.php"
+                },
+                {
+                  "name": "PermissionMiddleware.php",
+                  "path": "app/Http/Middleware/PermissionMiddleware.php"
+                },
+                {
+                  "name": "PreventRequestsDuringMaintenance.php",
+                  "path": "app/Http/Middleware/PreventRequestsDuringMaintenance.php"
+                },
+                {
+                  "name": "RedirectIfAuthenticated.php",
+                  "path": "app/Http/Middleware/RedirectIfAuthenticated.php"
+                },
+                {
+                  "name": "SuperAdminMiddleware.php",
+                  "path": "app/Http/Middleware/SuperAdminMiddleware.php"
+                },
+                {
+                  "name": "TrimStrings.php",
+                  "path": "app/Http/Middleware/TrimStrings.php"
+                },
+                {
+                  "name": "TrustHosts.php",
+                  "path": "app/Http/Middleware/TrustHosts.php"
+                },
+                {
+                  "name": "TrustProxies.php",
+                  "path": "app/Http/Middleware/TrustProxies.php"
+                },
+                {
+                  "name": "ValidateSignature.php",
+                  "path": "app/Http/Middleware/ValidateSignature.php"
+                },
+                {
+                  "name": "VerifyCsrfToken.php",
+                  "path": "app/Http/Middleware/VerifyCsrfToken.php"
+                }
+              ]
+            },
+            {
+              "name": "Requests",
+              "path": "app/Http/Requests",
+              "children": [
+                {
+                  "name": "Admin",
+                  "path": "app/Http/Requests/Admin",
+                  "children": [
+                    {
+                      "name": "CreateAdminRequest.php",
+                      "path": "app/Http/Requests/Admin/CreateAdminRequest.php"
+                    },
+                    {
+                      "name": "UpdateAdminRequest.php",
+                      "path": "app/Http/Requests/Admin/UpdateAdminRequest.php"
+                    },
+                    {
+                      "name": "UpdateUserRequest.php",
+                      "path": "app/Http/Requests/Admin/UpdateUserRequest.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Auth",
+                  "path": "app/Http/Requests/Auth",
+                  "children": [
+                    {
+                      "name": "RegisterRequest.php",
+                      "path": "app/Http/Requests/Auth/RegisterRequest.php"
+                    }
+                  ]
+                },
+                {
+                  "name": "Post",
+                  "path": "app/Http/Requests/Post",
+                  "children": [
+                    {
+                      "name": "PostRequest.php",
+                      "path": "app/Http/Requests/Post/PostRequest.php"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Infrastructure",
+          "path": "app/Infrastructure",
+          "children": [
+            {
+              "name": "Persistence",
+              "path": "app/Infrastructure/Persistence",
+              "children": []
+            },
+            {
+              "name": "Repositories",
+              "path": "app/Infrastructure/Repositories",
+              "children": [
+                {
+                  "name": "EloquentAdminRepository.php",
+                  "path": "app/Infrastructure/Repositories/EloquentAdminRepository.php"
+                },
+                {
+                  "name": "EloquentUserRepository.php",
+                  "path": "app/Infrastructure/Repositories/EloquentUserRepository.php"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Models",
+          "path": "app/Models",
+          "children": [
+            {
+              "name": "Admin.php",
+              "path": "app/Models/Admin.php"
+            },
+            {
+              "name": "Comment.php",
+              "path": "app/Models/Comment.php"
+            },
+            {
+              "name": "Like.php",
+              "path": "app/Models/Like.php"
+            },
+            {
+              "name": "Notification.php",
+              "path": "app/Models/Notification.php"
+            },
+            {
+              "name": "Post.php",
+              "path": "app/Models/Post.php"
+            },
+            {
+              "name": "User.php",
+              "path": "app/Models/User.php"
+            }
+          ]
+        },
+        {
+          "name": "Observers",
+          "path": "app/Observers",
+          "children": [
+            {
+              "name": "CommentObserver.php",
+              "path": "app/Observers/CommentObserver.php"
+            },
+            {
+              "name": "PostObserver.php",
+              "path": "app/Observers/PostObserver.php"
+            },
+            {
+              "name": "UserObserver.php",
+              "path": "app/Observers/UserObserver.php"
+            }
+          ]
+        },
+        {
+          "name": "Policies",
+          "path": "app/Policies",
+          "children": [
+            {
+              "name": "CommentPolicy.php",
+              "path": "app/Policies/CommentPolicy.php"
+            },
+            {
+              "name": "NotificationPolicy.php",
+              "path": "app/Policies/NotificationPolicy.php"
+            },
+            {
+              "name": "PostPolicy.php",
+              "path": "app/Policies/PostPolicy.php"
+            }
+          ]
+        },
+        {
+          "name": "Providers",
+          "path": "app/Providers",
+          "children": [
+            {
+              "name": "AppServiceProvider.php",
+              "path": "app/Providers/AppServiceProvider.php"
+            },
+            {
+              "name": "AuthServiceProvider.php",
+              "path": "app/Providers/AuthServiceProvider.php"
+            },
+            {
+              "name": "RepositoryServiceProvider.php",
+              "path": "app/Providers/RepositoryServiceProvider.php"
+            },
+            {
+              "name": "RouteServiceProvider.php",
+              "path": "app/Providers/RouteServiceProvider.php"
+            }
+          ]
+        },
+        {
+          "name": "Shared",
+          "path": "app/Shared",
+          "children": [
+            {
+              "name": "{Constants,Enums,Helpers,Traits}",
+              "path": "app/Shared/{Constants,Enums,Helpers,Traits}",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

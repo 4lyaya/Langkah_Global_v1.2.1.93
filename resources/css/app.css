@@ -1,0 +1,83 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+    html {
+        font-family: 'Inter', sans-serif;
+    }
+}
+
+@layer components {
+    .font-inter {
+        font-family: 'Inter', sans-serif;
+    }
+}
+
+/* Impersonation Specific Styles */
+.impersonate-popup {
+    max-width: 450px !important;
+}
+
+.impersonate-title {
+    color: #1e40af !important;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem !important;
+}
+
+.impersonate-html {
+    text-align: center !important;
+}
+
+.impersonate-confirm {
+    background: linear-gradient(135deg, #9333EA, #9333EA) !important;
+    border: none !important;
+}
+
+.impersonate-cancel {
+    background: linear-gradient(135deg, #dc2626, #dc2626) !important;
+    border: none !important;
+}
+
+.impersonate-toast {
+    border-left: 4px solid #10b981 !important;
+}
+
+.impersonate-confirm-popup {
+    max-width: 500px !important;
+}
+
+/* Mobile Responsive */
+@media (max-width: 640px) {
+
+    .impersonate-popup,
+    .impersonate-confirm-popup {
+        margin: 1rem !important;
+        width: calc(100vw - 2rem) !important;
+        max-width: calc(100vw - 2rem) !important;
+    }
+
+    .impersonate-title {
+        font-size: 1.25rem !important;
+    }
+}
+
+/* Animation for impersonation alerts */
+@keyframes impersonatePulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.02);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.impersonate-popup {
+    animation: impersonatePulse 0.5s ease-in-out;
+}
